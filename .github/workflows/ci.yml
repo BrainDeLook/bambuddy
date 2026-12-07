@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [codex/live-3d-ci]
   pull_request:
     branches: [main]
   workflow_dispatch:
